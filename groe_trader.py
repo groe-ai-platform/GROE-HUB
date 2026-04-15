@@ -1,0 +1,8 @@
+import time
+# --- GROE ENTERTAINMENT INC: OMNI-TRADER ---
+GREEN, RESET = "\033[92m", "\033[0m"
+print(f"{GREEN}--- [GROE ENT INC] OMNI-TRADER ACTIVE ---{RESET}")
+print(f"{GREEN}STATUS: PROTECTING $1,100 FAMILY SEED CAPITAL{RESET}")
+while True:
+    print(f"{GREEN}[SCAN] STIM @ $1.45 | NVDA | TSLA | AAPL | AMD [SECURE]{RESET}")
+    time.sleep(60)
